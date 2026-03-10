@@ -1,0 +1,5 @@
+models\Logro.class
+org\itson\casovideojuegos\CasoVideojuegos.class
+models\Jugador.class
+models\Videojuego.class
+models\Direccion.class
